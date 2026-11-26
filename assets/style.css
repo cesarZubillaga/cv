@@ -143,12 +143,31 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
 
 /* ---------- print ---------- */
 
+@page { size: A4; margin: 12mm 14mm; }
+
 @media print {
   :root { --ink: #000; --ink-soft: #222; --ink-faint: #555; --rule: #ccc; --bg: #fff; --bg-soft: #fff; --accent: #0f6b63; }
-  body { font-size: 10.5pt; line-height: 1.45; }
+  body { font-size: 10.5pt; line-height: 1.4; }
   .page { padding: 0; max-width: none; }
-  section { margin-top: 1.5rem; break-inside: avoid-page; }
-  .card, .project { border-color: #ddd; }
+  h1, h2, h3, .skills dt { letter-spacing: 0; }
+  section { margin-top: 1rem; break-inside: auto; }
+  h2 { margin-bottom: .6rem; padding-bottom: .25rem; }
   a { color: #000; text-decoration: none; }
   .no-print { display: none; }
+
+  /* Single column, no cards or tables — print and the ATS PDF read as headings and lines. */
+  .cards, .skills, .writeups { display: block; }
+  .card, .project { background: none; border: 0; border-radius: 0; padding: 0; margin: 0 0 .35rem; }
+  .card b { display: inline; font-size: 1rem; color: #000; letter-spacing: 0; }
+  .card b::after { content: " — "; font-weight: 600; }
+  .skills div { margin: 0 0 .35rem; }
+  .skills dt, .skills dd { display: inline; font-size: 10.5pt; text-transform: none; letter-spacing: 0; color: #222; }
+  .skills dt { font-weight: 700; }
+  .skills dt::after { content: ": "; }
+  table, thead, tbody, tr, th, td { display: block; width: auto; border: 0; padding: 0; white-space: normal; }
+  thead { display: none; }
+  tr { margin: 0 0 .35rem; }
+  td:first-child { display: inline; font-weight: 700; }
+  td:first-child::after { content: ": "; }
+  td:last-child { display: inline; }
 }

@@ -8,10 +8,10 @@ Pamplona / Iruña, Spain · working fully remote · willing to travel · open to
 production application code — PHP and Symfony backends, Angular and React frontends,
 ecommerce and bespoke internal tooling — before I moved into platform engineering, and I
 never put the code down, so I debug the service and the cluster underneath it with the
-same hands: Python, TypeScript and PHP on one side; Kubernetes, GitOps, Terraform and
-observability on the other.
+same hands: Python, TypeScript and PHP on one side; Kubernetes on EKS, GitOps, Terraform
+and observability on the other.
 
-**The CV is at [zubillagaberazacesar.com](https://zubillagaberazacesar.com)** — or open [`index.html`](index.html) locally, and print it to PDF.
+**The CV is at [zubillagaberazacesar.com](https://zubillagaberazacesar.com)** — or open [`index.html`](index.html) locally. Print that page for the formatted copy. [`cv.pdf`](cv.pdf) is the linear text for ATS uploads.
 
 ## Incident write-ups
 
@@ -29,9 +29,10 @@ broken before I found what actually was.
 
 | | |
 |---|---|
-| Orchestration | Kubernetes, k3s, Helm, Helmfile, Docker, Traefik |
+| AWS | EKS, IAM, S3, ECR, ALB, Secrets Manager |
+| Orchestration | Kubernetes, Karpenter, k3s, Helm, Helmfile, Docker, Traefik |
 | Infrastructure as code | Terraform, Ansible, Kustomize |
-| GitOps & CI/CD | ArgoCD, Flux, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions |
+| GitOps & CI/CD | ArgoCD, Flux, GitLab CI, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions |
 | Observability | Prometheus, Grafana, Alertmanager, Datadog, EFK/Kibana, Jaeger |
 | Security | Trivy, Kyverno, Sealed Secrets, AWS Secrets Manager, Cloudflare Tunnel + Access |
 | Languages | Python, TypeScript, PHP, SQL, Bash |

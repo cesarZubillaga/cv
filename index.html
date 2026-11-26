@@ -27,7 +27,7 @@
     frontends, ecommerce and bespoke internal tooling — before I moved into platform
     engineering, and I never put the code down, so I debug the service and the cluster
     underneath it with the same hands: <strong>Python, TypeScript and PHP</strong> on one
-    side, <strong>Kubernetes, GitOps, Terraform and observability</strong> on the other.
+    side, <strong>Kubernetes on EKS, GitOps, Terraform and observability</strong> on the other.
     Outside work I run a small
     production Kubernetes cluster for a trading platform I built end to end — including an
     autonomous coding agent that picks up issues, opens pull requests and reviews them.
@@ -52,12 +52,16 @@
       <h3>DevOps Engineer <span class="at">· Niji (formerly Neo9 Iberia)</span></h3>
       <span class="when">Dec 2022 — present</span>
     </div>
-    <p class="place">Madrid-based · now fully remote · 3 yrs 10 mos</p>
+    <p class="place">Madrid-based · now fully remote · 3 yrs 11 mos</p>
     <ul>
+      <li>On the Aon platform, upgraded Amazon EKS — control plane, managed addons and Karpenter
+          node pools — across successive Kubernetes versions, most recently from 1.34 to 1.35,
+          with the cluster and its IAM defined in Terraform.</li>
       <li>Built monitoring and alerting on Prometheus, Grafana and Alertmanager, giving teams
           real visibility into service health and response times.</li>
-      <li>Managed infrastructure as code in Terraform with reusable, versioned modules and
-          CI validation on every change.</li>
+      <li>Managed infrastructure as code in Terraform — EKS, IAM (including IRSA), S3 and
+          load-balancer rules — with reusable, versioned modules and GitLab CI validation on
+          every change.</li>
       <li>Automated container image scanning and policy enforcement with Trivy and Kyverno, and
           integrated secret management — AWS Secrets Manager, Sealed Secrets — into Kubernetes
           workloads.</li>
@@ -201,9 +205,10 @@
 <section>
   <h2>Tools</h2>
   <dl class="skills">
-    <div><dt>Orchestration</dt><dd>Kubernetes, k3s, Helm, Helmfile, Docker, Traefik, nginx ingress</dd></div>
+    <div><dt>AWS</dt><dd>EKS, IAM, S3, ECR, ALB, Secrets Manager</dd></div>
+    <div><dt>Orchestration</dt><dd>Kubernetes, Karpenter, k3s, Helm, Helmfile, Docker, Traefik, nginx ingress</dd></div>
     <div><dt>Infrastructure as code</dt><dd>Terraform (reusable modules, CI validation), Ansible, Kustomize</dd></div>
-    <div><dt>GitOps &amp; CI/CD</dt><dd>ArgoCD, Flux (incl. image automation), Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions</dd></div>
+    <div><dt>GitOps &amp; CI/CD</dt><dd>ArgoCD, Flux (incl. image automation), GitLab CI, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions</dd></div>
     <div><dt>Observability</dt><dd>Prometheus, Grafana, Alertmanager, Datadog, Elasticsearch/Kibana (EFK), Jaeger</dd></div>
     <div><dt>Security</dt><dd>Trivy, Kyverno, Sealed Secrets, AWS Secrets Manager, Cloudflare Tunnel + Access</dd></div>
     <div><dt>Languages</dt><dd>Python, TypeScript/JavaScript, PHP, SQL, Bash</dd></div>
@@ -242,7 +247,7 @@
 
 <footer>
   <span>Source for this page: <a href="https://github.com/cesarZubillaga/cv">github.com/cesarZubillaga/cv</a></span>
-  <span class="no-print">Print this page to get the PDF.</span>
+  <span class="no-print">Formatted page: print from the browser. Plain text for ATS: <a href="cv.pdf">cv.pdf</a>.</span>
 </footer>
 
 </main>
