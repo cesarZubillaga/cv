@@ -1,5 +1,7 @@
 # The API that its own liveness probe killed
 
+*[Español](es/api-killed-by-its-own-liveness-probe.md)*
+
 **Date:** 16 October 2026 · **Impact:** API terminated mid-session (exit 137), dashboard dead
 
 ## Summary

@@ -1,5 +1,7 @@
 # An SSO login page served as a container image
 
+*[Español](es/cloudflare-access-vs-oci-registry.md)*
+
 **Date:** 18–19 October 2026 · **Impact:** image automation stalled silently; image scanning broken
 
 ## Summary

@@ -1,0 +1,373 @@
+{
+  "site": {
+    "base_url": "https://zubillagaberazacesar.com",
+    "default_lang": "en",
+    "repo": "https://github.com/cesarZubillaga/cv"
+  },
+  "identity": {
+    "name": "César Zubillaga Beraza",
+    "contact": [
+      { "label": "github.com/cesarZubillaga", "href": "https://github.com/cesarZubillaga" },
+      { "label": "linkedin.com/in/cesar-zubillaga-beraza", "href": "https://www.linkedin.com/in/cesar-zubillaga-beraza" },
+      { "label": "zubillagaberazacesar.com", "href": "https://zubillagaberazacesar.com" }
+    ]
+  },
+  "languages": [
+    { "code": "en", "html_lang": "en", "out": "index.html", "url_path": "/", "pdf": "cv.pdf", "short": "EN", "name": "English" },
+    { "code": "es", "html_lang": "es", "out": "es/index.html", "url_path": "/es/", "pdf": "es/cv.pdf", "short": "ES", "name": "Español" }
+  ],
+  "pages": {
+    "en": {
+      "title": "César Zubillaga — Platform &amp; DevOps Engineer",
+      "description": "Platform and DevOps engineer in Pamplona, Spain. Six years as a software developer, then seven running what developers ship: Python, TypeScript and PHP on one side, Kubernetes, GitOps, Terraform and observability on the other.",
+      "switcher_label": "Language",
+      "role": "Platform &amp; DevOps Engineer",
+      "where": "Pamplona&nbsp;/&nbsp;Iruña, Spain · working fully remote · willing to travel · open to EU&nbsp;/&nbsp;US",
+      "summary": "<strong>Six years as a software developer</strong>, then seven keeping software running. I shipped production application code — PHP and Symfony backends, Angular and React frontends, ecommerce and bespoke internal tooling — before I moved into platform engineering, and I never put the code down, so I debug the service and the cluster underneath it with the same hands: <strong>Python, TypeScript and PHP</strong> on one side, <strong>Kubernetes on EKS, GitOps, Terraform and observability</strong> on the other. Outside work I run a small production Kubernetes cluster for a trading platform I built end to end — including a queue of coding agents that pick up issues, open pull requests and review each other, one of them now on a model running in my own house.",
+      "footer_source": "Source for this page: ",
+      "footer_print": "Formatted page: print from the browser. Plain text for ATS: ",
+      "sections": [
+        {
+          "type": "cards",
+          "heading": "At a glance",
+          "items": [
+            { "big": "6 yrs", "text": "as a developer — PHP, Symfony, Angular, React, production ecommerce" },
+            { "big": "+ 7 yrs", "text": "platform &amp; DevOps on top of it, still writing code daily" },
+            { "big": "End to end", "text": "market data ingest → API → React dashboard → cluster, built solo" },
+            { "big": "Agents", "text": "a queue of LLM agents shipping reviewed PRs against a real backlog, on a quota ledger" }
+          ]
+        },
+        {
+          "type": "experience",
+          "heading": "Experience",
+          "jobs": [
+            {
+              "role": "DevOps Engineer",
+              "at": "Niji (formerly Neo9 Iberia)",
+              "when": "Dec 2022 — present",
+              "place": "Madrid-based · now fully remote · 4 yrs",
+              "bullets": [
+                "On the Aon platform, upgraded Amazon EKS — control plane, managed addons and Karpenter node pools — across successive Kubernetes versions, most recently from 1.34 to 1.35, with the cluster and its IAM defined in Terraform.",
+                "Built monitoring and alerting on Prometheus, Grafana and Alertmanager, giving teams real visibility into service health and response times.",
+                "Managed infrastructure as code in Terraform — EKS, IAM (including IRSA), S3 and load-balancer rules — with reusable, versioned modules and GitLab CI validation on every change.",
+                "Automated container image scanning and policy enforcement with Trivy and Kyverno, and integrated secret management — AWS Secrets Manager, Sealed Secrets — into Kubernetes workloads.",
+                "Defined deployment strategies (rolling, blue/green, canary) with Helmfile and ArgoCD, and set deployment standards with development teams to shorten delivery times through GitOps and documentation people actually read.",
+                "Since 2025, brought LLM agents into that same workflow: drafting and reviewing infrastructure changes against the existing module conventions, so review effort goes to intent rather than boilerplate.",
+                "Built the controls that make that safe to keep doing: a task router on the Agent SDK that delegates only to an allowlist of approved models and pinned specialists, a hook that stops a destructive shell command before it runs, and a local dashboard of every agent run, every intervention by that guard and how much of the plan is left.",
+                "Treat agent output as untrusted input — the same CI validation, policy gates and human review as anything written by hand. The pipeline is the control, not the prompt."
+              ]
+            },
+            {
+              "role": "Arcmedia AG",
+              "when": "Oct 2016 — Dec 2022",
+              "place": "Madrid, Spain · 6 yrs 3 mos",
+              "stints": [
+                {
+                  "role": "DevOps Engineer",
+                  "when": "Feb 2020 — Dec 2022",
+                  "bullets": [
+                    "Built CI/CD pipelines on Jenkins and Bitbucket, reaching zero-downtime deployments across Magento 2, Drupal and internal projects.",
+                    "Automated server configuration and provisioning with Ansible, cutting provisioning time and keeping environments consistent with each other.",
+                    "Instrumented services and key metrics in Datadog, improving operational stability and bringing mean time to resolution down."
+                  ]
+                },
+                {
+                  "role": "Developer",
+                  "when": "Oct 2016 — Dec 2022",
+                  "place": "Kept shipping application code alongside the DevOps work from 2020 on.",
+                  "bullets": [
+                    "Built internal automation tooling end to end, including a catalogue management application for a Swiss jewellery chain in PHP and Angular 2, integrating Redis, MySQL and Elasticsearch over a private network and deployed in Docker containers — keeping product data in sync between internal and external systems.",
+                    "Developed and maintained client projects on Magento 2 and Drupal: custom modules, data integrations with external systems and the performance work that followed them in production."
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "Developer",
+              "at": "Autocasión (Grupo Vocento)",
+              "when": "Sep 2015 — Oct 2016",
+              "bullets": [
+                "Migrated the platform to Symfony 2 with MySQL and Redis, improving performance and content management for one of Spain's larger used-car marketplaces."
+              ]
+            },
+            {
+              "role": "Independent developer",
+              "at": "zbc.space",
+              "when": "Nov 2014 — present",
+              "bullets": [
+                "Web projects for direct clients: corporate sites, ecommerce, custom content managers and bespoke internal tooling."
+              ]
+            },
+            {
+              "role": "Earlier",
+              "earlier": [
+                "<b>Zopo Mobile España</b> — software &amp; ecommerce lead, Feb 2014 – Nov 2014. Custom PrestaShop storefront and an order-tracking module built on the carrier's service.",
+                "<b>desnaweb</b> — founder, May 2012 – Aug 2014. A technical support business for phone retailers, running on an AngularJS + Symfony SPA I wrote, covering everything from delivery notes to repair tracking.",
+                "<b>Flat Comunicación</b> — web developer, Aug 2013 – Feb 2014."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "project",
+          "heading": "Platform I run outside work",
+          "name": "Trading Behaviour Analyzer",
+          "lead": "A personal system that ingests market data, surfaces destructive trading patterns and validates signals. Seven repositories, roughly 258k lines of code and 420 test files, built and operated by one person. It is the place where I get to own every layer at once — the ingest, the API, the dashboard, the cluster they run on, and the pager when it breaks.",
+          "table": {
+            "head": ["Layer", "What it is"],
+            "rows": [
+              ["Backend", "FastAPI + PostgreSQL, Interactive Brokers order flow over <code>ib_insync</code>, candles, order book, websocket feed"],
+              ["Frontend", "React 19, Vite, Tailwind 4, TanStack Query, Recharts, a three.js viewer — six scanners, keyboard-driven navigation, and mobile debugged on a real handset over USB"],
+              ["Ingest", "APScheduler process: screener → LLM or technical signal → Postgres; Alpaca candles; rating enrichment"],
+              ["Risk controls", "Discipline enforced by the API rather than by me: a guard that closes a position losing more than 3% of capital, three losing trades locking a symbol until the next day, entries conditional on a candle closing over a moving average, and an LLM that may size a position only inside those rules"],
+              ["Platform", "k3s, Helmfile, Flux (GitOps, image automation), sealed-secrets, Traefik, Cloudflare Tunnel + Access, self-hosted Gitea with Actions runners, Renovate"],
+              ["Observability", "kube-prometheus-stack, Alertmanager, EFK with Kibana, and OpenTelemetry tracing from Traefik through the API into Jaeger"],
+              ["Agents", "A work queue on Gitea issues with one agent per role — plan, implement, review, propose, watch — capped by a turn-based quota ledger, fed by deterministic probes that spend no quota at all (Trivy scans, log triage out of Elasticsearch, a watchdog for a strategy that stops emitting signals), with a dashboard built in CI and deployed by Flux. The implementer currently runs a local Qwen model through Ollama on a machine at home."]
+            ]
+          }
+        },
+        {
+          "type": "writeups",
+          "heading": "Incident write-ups",
+          "intro": "Three failures from that cluster, written up the way I would write them up for a team. They are the honest version: what I thought was broken, and what actually was.",
+          "items": [
+            {
+              "href": "postmortems/k3s-eviction-loop.md",
+              "title": "422 restarts from a single character",
+              "text": "A <code>=</code> where the kubelet wanted a <code>&lt;</code> put k3s in a restart loop for six hours — while the workloads kept serving traffic, which is exactly what made it hard to see."
+            },
+            {
+              "href": "postmortems/api-killed-by-its-own-liveness-probe.md",
+              "title": "The API that its own liveness probe killed",
+              "text": "Thousands of \"no free DB connection\" lines in the log, and every one of them was a symptom rather than the cause. The trigger was a burst from the frontend and a synchronous handler holding a ten-slot pool."
+            },
+            {
+              "href": "postmortems/cloudflare-access-vs-oci-registry.md",
+              "title": "An SSO login page served as a container image",
+              "text": "Cloudflare Access answering <code>/v2/</code> with a redirect broke Flux and Trivy at once. The fix turned on a detail of how the registry derives its auth realm."
+            }
+          ]
+        },
+        {
+          "type": "deflist",
+          "heading": "Tools",
+          "items": [
+            { "dt": "AWS", "dd": "EKS, IAM, S3, ECR, ALB, Secrets Manager" },
+            { "dt": "Orchestration", "dd": "Kubernetes, Karpenter, k3s, Helm, Helmfile, Docker, Traefik, nginx ingress" },
+            { "dt": "Infrastructure as code", "dd": "Terraform (reusable modules, CI validation), Ansible, Kustomize" },
+            { "dt": "GitOps &amp; CI/CD", "dd": "ArgoCD, Flux (incl. image automation), GitLab CI, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions, Renovate" },
+            { "dt": "Observability", "dd": "Prometheus, Grafana, Alertmanager, Datadog, OpenTelemetry, Elasticsearch/Kibana (EFK), Jaeger" },
+            { "dt": "Security", "dd": "Trivy, Kyverno, Sealed Secrets, AWS Secrets Manager, Cloudflare Tunnel + Access" },
+            { "dt": "Languages", "dd": "Python, TypeScript/JavaScript, PHP, SQL, Bash" },
+            { "dt": "Frameworks", "dd": "FastAPI, Symfony, React, Angular, Magento 2, Drupal" },
+            { "dt": "Data stores", "dd": "PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch" },
+            { "dt": "AI in production", "dd": "Agent SDK and the Anthropic API, agent orchestration with approved-model allowlists, quota ledgers and audit trails, guards against destructive commands, local models through Ollama" }
+          ]
+        },
+        {
+          "type": "education",
+          "heading": "Education",
+          "items": [
+            {
+              "role": "Telecommunications Engineering",
+              "at": "Universidad Pública de Navarra",
+              "when": "2009",
+              "place": "Specialisation in image and sound: digital signal processing, transmission systems."
+            },
+            {
+              "role": "Image and Sound",
+              "at": "Escuela CTL, Pamplona",
+              "when": "2007",
+              "place": "Higher vocational diploma, 2,000 hours."
+            }
+          ]
+        },
+        {
+          "type": "deflist",
+          "heading": "Languages",
+          "items": [
+            { "dt": "Spanish", "dd": "Native" },
+            { "dt": "English", "dd": "C1 — Cambridge C1 Advanced (CAE)" },
+            { "dt": "French", "dd": "B1 — intermediate" }
+          ]
+        }
+      ]
+    },
+    "es": {
+      "title": "César Zubillaga — Ingeniero de plataforma y DevOps",
+      "description": "Ingeniero de plataforma y DevOps en Pamplona. Seis años como desarrollador de software y siete manteniendo en pie lo que otros despliegan: Python, TypeScript y PHP por un lado; Kubernetes, GitOps, Terraform y observabilidad por el otro.",
+      "switcher_label": "Idioma",
+      "role": "Ingeniero de plataforma y DevOps",
+      "where": "Pamplona&nbsp;/&nbsp;Iruña, España · trabajo en remoto · disponible para viajar · abierto a UE&nbsp;/&nbsp;EE.&nbsp;UU.",
+      "summary": "<strong>Seis años como desarrollador de software</strong> y siete manteniendo software en producción. Escribí código de aplicación que fue a producción — backends en PHP y Symfony, frontends en Angular y React, ecommerce y herramientas internas a medida — antes de pasarme a la ingeniería de plataforma, y nunca dejé el código, así que depuro el servicio y el clúster que tiene debajo con las mismas manos: <strong>Python, TypeScript y PHP</strong> por un lado; <strong>Kubernetes sobre EKS, GitOps, Terraform y observabilidad</strong> por el otro. Fuera del trabajo mantengo un clúster de Kubernetes pequeño, pero en producción, para una plataforma de trading que he construido de punta a punta — con una cola de agentes que cogen issues, abren pull requests y se revisan entre ellos; uno de ellos ya sobre un modelo que corre en mi propia casa.",
+      "footer_source": "Código de esta página: ",
+      "footer_print": "Versión maquetada: imprime desde el navegador. Texto plano para ATS: ",
+      "sections": [
+        {
+          "type": "cards",
+          "heading": "De un vistazo",
+          "items": [
+            { "big": "6 años", "text": "como desarrollador — PHP, Symfony, Angular, React, ecommerce en producción" },
+            { "big": "+ 7 años", "text": "de plataforma y DevOps encima de eso, sin dejar de escribir código a diario" },
+            { "big": "De punta a punta", "text": "ingesta de datos de mercado → API → panel en React → clúster, en solitario" },
+            { "big": "Agentes", "text": "una cola de agentes LLM entregando PRs revisados contra un backlog real, con cuota contada" }
+          ]
+        },
+        {
+          "type": "experience",
+          "heading": "Experiencia",
+          "jobs": [
+            {
+              "role": "DevOps Engineer",
+              "at": "Niji (antes Neo9 Iberia)",
+              "when": "dic 2022 — actualidad",
+              "place": "Con base en Madrid · hoy en remoto · 4 años",
+              "bullets": [
+                "En la plataforma de Aon, actualicé Amazon EKS — plano de control, addons gestionados y los node pools de Karpenter — a través de versiones sucesivas de Kubernetes, la última de la 1.34 a la 1.35, con el clúster y su IAM definidos en Terraform.",
+                "Monté la monitorización y el alertado sobre Prometheus, Grafana y Alertmanager, de forma que los equipos ven de verdad la salud de sus servicios y sus tiempos de respuesta.",
+                "Gestioné la infraestructura como código en Terraform — EKS, IAM (incluido IRSA), S3 y reglas de balanceador — con módulos reutilizables y versionados, y validación en GitLab CI en cada cambio.",
+                "Automaticé el escaneo de imágenes y la aplicación de políticas con Trivy y Kyverno, e integré la gestión de secretos — AWS Secrets Manager, Sealed Secrets — en las cargas de Kubernetes.",
+                "Definí estrategias de despliegue (rolling, blue/green, canary) con Helmfile y ArgoCD, y acordé estándares de despliegue con los equipos de desarrollo para acortar los tiempos de entrega mediante GitOps y documentación que la gente lee de verdad.",
+                "Desde 2025, metí agentes LLM en ese mismo flujo: redactan y revisan cambios de infraestructura respetando las convenciones de los módulos existentes, así el esfuerzo de revisión va a la intención y no al boilerplate.",
+                "Construí los controles que permiten seguir haciéndolo sin sustos: un enrutador de tareas sobre el Agent SDK que solo delega en una lista de modelos aprobados y especialistas fijados, un hook que detiene un comando de shell destructivo antes de que se ejecute, y un panel local con cada ejecución del agente, cada intervención de esa guarda y cuánto queda del plan.",
+                "Trato la salida de un agente como entrada no confiable: la misma validación en CI, las mismas puertas de política y la misma revisión humana que cualquier cosa escrita a mano. El control es el pipeline, no el prompt."
+              ]
+            },
+            {
+              "role": "Arcmedia AG",
+              "when": "oct 2016 — dic 2022",
+              "place": "Madrid · 6 años y 3 meses",
+              "stints": [
+                {
+                  "role": "DevOps Engineer",
+                  "when": "feb 2020 — dic 2022",
+                  "bullets": [
+                    "Monté pipelines de CI/CD en Jenkins y Bitbucket hasta llegar a despliegues sin corte de servicio en Magento 2, Drupal y proyectos internos.",
+                    "Automaticé la configuración y el aprovisionamiento de servidores con Ansible, recortando el tiempo de aprovisionamiento y manteniendo los entornos coherentes entre sí.",
+                    "Instrumenté servicios y métricas clave en Datadog, lo que mejoró la estabilidad operativa y bajó el tiempo medio de resolución."
+                  ]
+                },
+                {
+                  "role": "Desarrollador",
+                  "when": "oct 2016 — dic 2022",
+                  "place": "Seguí entregando código de aplicación en paralelo al trabajo de DevOps desde 2020.",
+                  "bullets": [
+                    "Construí herramientas internas de automatización de punta a punta, entre ellas una aplicación de gestión de catálogo para una cadena de joyerías suiza en PHP y Angular 2, integrando Redis, MySQL y Elasticsearch sobre una red privada y desplegada en contenedores Docker — manteniendo los datos de producto sincronizados entre los sistemas internos y los externos.",
+                    "Desarrollé y mantuve proyectos de cliente sobre Magento 2 y Drupal: módulos a medida, integraciones de datos con sistemas externos y el trabajo de rendimiento que venía después en producción."
+                  ]
+                }
+              ]
+            },
+            {
+              "role": "Desarrollador",
+              "at": "Autocasión (Grupo Vocento)",
+              "when": "sep 2015 — oct 2016",
+              "bullets": [
+                "Migré la plataforma a Symfony 2 con MySQL y Redis, mejorando el rendimiento y la gestión de contenidos de uno de los mayores portales de coches de segunda mano de España."
+              ]
+            },
+            {
+              "role": "Desarrollador independiente",
+              "at": "zbc.space",
+              "when": "nov 2014 — actualidad",
+              "bullets": [
+                "Proyectos web para clientes directos: webs corporativas, ecommerce, gestores de contenido a medida y herramientas internas específicas."
+              ]
+            },
+            {
+              "role": "Antes",
+              "earlier": [
+                "<b>Zopo Mobile España</b> — responsable de software y ecommerce, feb 2014 – nov 2014. Tienda PrestaShop a medida y un módulo de seguimiento de pedidos construido sobre el servicio de la agencia de transporte.",
+                "<b>desnaweb</b> — fundador, may 2012 – ago 2014. Un negocio de soporte técnico para tiendas de telefonía, funcionando sobre una SPA en AngularJS + Symfony que escribí yo, de los albaranes al seguimiento de reparaciones.",
+                "<b>Flat Comunicación</b> — desarrollador web, ago 2013 – feb 2014."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "project",
+          "heading": "La plataforma que mantengo fuera del trabajo",
+          "name": "Trading Behaviour Analyzer",
+          "lead": "Un sistema personal que ingiere datos de mercado, saca a la luz patrones de trading destructivos y valida señales. Siete repositorios, unas 258.000 líneas de código y 420 ficheros de test, construido y operado por una sola persona. Es el sitio donde me toca ser dueño de todas las capas a la vez: la ingesta, la API, el panel, el clúster donde corren y el aviso al móvil cuando algo se rompe.",
+          "table": {
+            "head": ["Capa", "Qué es"],
+            "rows": [
+              ["Backend", "FastAPI + PostgreSQL, flujo de órdenes de Interactive Brokers con <code>ib_insync</code>, velas, libro de órdenes y feed por websocket"],
+              ["Frontend", "React 19, Vite, Tailwind 4, TanStack Query, Recharts y un visor en three.js — seis escáneres, navegación con teclado y la versión móvil depurada en un teléfono real por USB"],
+              ["Ingesta", "Proceso con APScheduler: screener → señal técnica o de LLM → Postgres; velas de Alpaca; enriquecimiento con ratings"],
+              ["Controles de riesgo", "La disciplina la impone la API, no yo: una guarda que cierra la posición que pierde más del 3% del capital, tres operaciones perdedoras que bloquean un valor hasta el día siguiente, entradas condicionadas al cierre de una vela sobre una media móvil, y un LLM que solo puede dimensionar una posición dentro de esas reglas"],
+              ["Plataforma", "k3s, Helmfile, Flux (GitOps, automatización de imágenes), sealed-secrets, Traefik, Cloudflare Tunnel + Access, Gitea autoalojado con runners de Actions, Renovate"],
+              ["Observabilidad", "kube-prometheus-stack, Alertmanager, EFK con Kibana y trazas con OpenTelemetry desde Traefik, pasando por la API, hasta Jaeger"],
+              ["Agentes", "Una cola de trabajo sobre los issues de Gitea con un agente por rol — planificar, implementar, revisar, proponer, vigilar — limitados por un libro de cuotas por turnos y alimentados por sondas deterministas que no gastan cuota (escaneos de Trivy, triaje de logs desde Elasticsearch, un vigía para la estrategia que deja de emitir señales), con un panel que se construye en CI y despliega Flux. El implementador corre hoy sobre un modelo Qwen local a través de Ollama, en una máquina de casa."]
+            ]
+          }
+        },
+        {
+          "type": "writeups",
+          "heading": "Análisis de incidentes",
+          "intro": "Tres fallos de ese clúster, escritos como los escribiría para un equipo. Son la versión honesta: qué creí que estaba roto y qué lo estaba de verdad.",
+          "items": [
+            {
+              "href": "postmortems/es/k3s-eviction-loop.md",
+              "title": "422 reinicios por un solo carácter",
+              "text": "Un <code>=</code> donde el kubelet quería un <code>&lt;</code> dejó k3s en bucle de reinicio durante seis horas — mientras las cargas seguían sirviendo tráfico, que es justo lo que lo hizo difícil de ver."
+            },
+            {
+              "href": "postmortems/es/api-killed-by-its-own-liveness-probe.md",
+              "title": "La API que mató su propia sonda de vida",
+              "text": "Miles de líneas de «no hay conexión libre a la BD» en el log, y todas eran síntoma, no causa. El disparo fue una ráfaga del frontend contra un handler síncrono que retenía un pool de diez huecos."
+            },
+            {
+              "href": "postmortems/es/cloudflare-access-vs-oci-registry.md",
+              "title": "Una página de login SSO servida como imagen de contenedor",
+              "text": "Cloudflare Access respondiendo a <code>/v2/</code> con una redirección rompió Flux y Trivy a la vez. La solución dependía de un detalle: de dónde saca el registro el realm de su autenticación."
+            }
+          ]
+        },
+        {
+          "type": "deflist",
+          "heading": "Herramientas",
+          "items": [
+            { "dt": "AWS", "dd": "EKS, IAM, S3, ECR, ALB, Secrets Manager" },
+            { "dt": "Orquestación", "dd": "Kubernetes, Karpenter, k3s, Helm, Helmfile, Docker, Traefik, nginx ingress" },
+            { "dt": "Infraestructura como código", "dd": "Terraform (módulos reutilizables, validación en CI), Ansible, Kustomize" },
+            { "dt": "GitOps y CI/CD", "dd": "ArgoCD, Flux (con automatización de imágenes), GitLab CI, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions, Renovate" },
+            { "dt": "Observabilidad", "dd": "Prometheus, Grafana, Alertmanager, Datadog, OpenTelemetry, Elasticsearch/Kibana (EFK), Jaeger" },
+            { "dt": "Seguridad", "dd": "Trivy, Kyverno, Sealed Secrets, AWS Secrets Manager, Cloudflare Tunnel + Access" },
+            { "dt": "Lenguajes", "dd": "Python, TypeScript/JavaScript, PHP, SQL, Bash" },
+            { "dt": "Frameworks", "dd": "FastAPI, Symfony, React, Angular, Magento 2, Drupal" },
+            { "dt": "Almacenes de datos", "dd": "PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch" },
+            { "dt": "IA en producción", "dd": "Agent SDK y la API de Anthropic, orquestación de agentes con listas de modelos aprobados, libros de cuota y traza de auditoría, guardas contra comandos destructivos, modelos locales con Ollama" }
+          ]
+        },
+        {
+          "type": "education",
+          "heading": "Formación",
+          "items": [
+            {
+              "role": "Ingeniería de Telecomunicación",
+              "at": "Universidad Pública de Navarra",
+              "when": "2009",
+              "place": "Especialidad en imagen y sonido: procesado digital de la señal, sistemas de transmisión."
+            },
+            {
+              "role": "Imagen y Sonido",
+              "at": "Escuela CTL, Pamplona",
+              "when": "2007",
+              "place": "Ciclo formativo de grado superior, 2.000 horas."
+            }
+          ]
+        },
+        {
+          "type": "deflist",
+          "heading": "Idiomas",
+          "items": [
+            { "dt": "Español", "dd": "Nativo" },
+            { "dt": "Inglés", "dd": "C1 — Cambridge C1 Advanced (CAE)" },
+            { "dt": "Francés", "dd": "B1 — intermedio" }
+          ]
+        }
+      ]
+    }
+  }
+}

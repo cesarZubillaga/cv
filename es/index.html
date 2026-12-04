@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>César Zubillaga — Ingeniero de plataforma y DevOps</title>
+<meta name="description" content="Ingeniero de plataforma y DevOps en Pamplona. Seis años como desarrollador de software y siete manteniendo en pie lo que otros despliegan: Python, TypeScript y PHP por un lado; Kubernetes, GitOps, Terraform y observabilidad por el otro.">
+<link rel="alternate" hreflang="en" href="https://zubillagaberazacesar.com/">
+<link rel="alternate" hreflang="x-default" href="https://zubillagaberazacesar.com/">
+<link rel="alternate" hreflang="es" href="https://zubillagaberazacesar.com/es/">
+<link rel="canonical" href="https://zubillagaberazacesar.com/es/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230f6b63%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27sans-serif%27 font-size=%2716%27 font-weight=%27700%27 fill=%27white%27 text-anchor=%27middle%27%3ECZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main class="page">
+
+<nav class="langs no-print" aria-label="Idioma">
+    <a href="../index.html" hreflang="en" lang="en">EN</a>
+    <span aria-current="page">ES</span>
+</nav>
+
+<header>
+  <h1>César Zubillaga Beraza</h1>
+  <p class="role">Ingeniero de plataforma y DevOps</p>
+  <p class="where">Pamplona&nbsp;/&nbsp;Iruña, España · trabajo en remoto · disponible para viajar · abierto a UE&nbsp;/&nbsp;EE.&nbsp;UU.</p>
+  <ul class="contact">
+    <li><a href="https://github.com/cesarZubillaga">github.com/cesarZubillaga</a></li>
+    <li><a href="https://www.linkedin.com/in/cesar-zubillaga-beraza">linkedin.com/in/cesar-zubillaga-beraza</a></li>
+    <li><a href="https://zubillagaberazacesar.com">zubillagaberazacesar.com</a></li>
+  </ul>
+
+  <p class="summary">
+    <strong>Seis años como desarrollador de software</strong> y siete manteniendo software en producción. Escribí código de aplicación que fue a producción — backends en PHP y Symfony, frontends en Angular y React, ecommerce y herramientas internas a medida — antes de pasarme a la ingeniería de plataforma, y nunca dejé el código, así que depuro el servicio y el clúster que tiene debajo con las mismas manos: <strong>Python, TypeScript y PHP</strong> por un lado; <strong>Kubernetes sobre EKS, GitOps, Terraform y observabilidad</strong> por el otro. Fuera del trabajo mantengo un clúster de Kubernetes pequeño, pero en producción, para una plataforma de trading que he construido de punta a punta — con una cola de agentes que cogen issues, abren pull requests y se revisan entre ellos; uno de ellos ya sobre un modelo que corre en mi propia casa.
+  </p>
+</header>
+
+<section>
+  <h2>De un vistazo</h2>
+  <div class="cards">
+    <div class="card"><b>6 años</b><span>como desarrollador — PHP, Symfony, Angular, React, ecommerce en producción</span></div>
+    <div class="card"><b>+ 7 años</b><span>de plataforma y DevOps encima de eso, sin dejar de escribir código a diario</span></div>
+    <div class="card"><b>De punta a punta</b><span>ingesta de datos de mercado → API → panel en React → clúster, en solitario</span></div>
+    <div class="card"><b>Agentes</b><span>una cola de agentes LLM entregando PRs revisados contra un backlog real, con cuota contada</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Experiencia</h2>
+  <article class="job">
+    <div class="job-head">
+      <h3>DevOps Engineer <span class="at">· Niji (antes Neo9 Iberia)</span></h3>
+      <span class="when">dic 2022 — actualidad</span>
+    </div>
+    <p class="place">Con base en Madrid · hoy en remoto · 4 años</p>
+    <ul>
+      <li>En la plataforma de Aon, actualicé Amazon EKS — plano de control, addons gestionados y los node pools de Karpenter — a través de versiones sucesivas de Kubernetes, la última de la 1.34 a la 1.35, con el clúster y su IAM definidos en Terraform.</li>
+      <li>Monté la monitorización y el alertado sobre Prometheus, Grafana y Alertmanager, de forma que los equipos ven de verdad la salud de sus servicios y sus tiempos de respuesta.</li>
+      <li>Gestioné la infraestructura como código en Terraform — EKS, IAM (incluido IRSA), S3 y reglas de balanceador — con módulos reutilizables y versionados, y validación en GitLab CI en cada cambio.</li>
+      <li>Automaticé el escaneo de imágenes y la aplicación de políticas con Trivy y Kyverno, e integré la gestión de secretos — AWS Secrets Manager, Sealed Secrets — en las cargas de Kubernetes.</li>
+      <li>Definí estrategias de despliegue (rolling, blue/green, canary) con Helmfile y ArgoCD, y acordé estándares de despliegue con los equipos de desarrollo para acortar los tiempos de entrega mediante GitOps y documentación que la gente lee de verdad.</li>
+      <li>Desde 2025, metí agentes LLM en ese mismo flujo: redactan y revisan cambios de infraestructura respetando las convenciones de los módulos existentes, así el esfuerzo de revisión va a la intención y no al boilerplate.</li>
+      <li>Construí los controles que permiten seguir haciéndolo sin sustos: un enrutador de tareas sobre el Agent SDK que solo delega en una lista de modelos aprobados y especialistas fijados, un hook que detiene un comando de shell destructivo antes de que se ejecute, y un panel local con cada ejecución del agente, cada intervención de esa guarda y cuánto queda del plan.</li>
+      <li>Trato la salida de un agente como entrada no confiable: la misma validación en CI, las mismas puertas de política y la misma revisión humana que cualquier cosa escrita a mano. El control es el pipeline, no el prompt.</li>
+    </ul>
+  </article>
+  <article class="job">
+    <div class="job-head">
+      <h3>Arcmedia AG</h3>
+      <span class="when">oct 2016 — dic 2022</span>
+    </div>
+    <p class="place">Madrid · 6 años y 3 meses</p>
+    <div class="stint">
+    <div class="job-head">
+      <h3>DevOps Engineer</h3>
+      <span class="when">feb 2020 — dic 2022</span>
+    </div>
+    <ul>
+      <li>Monté pipelines de CI/CD en Jenkins y Bitbucket hasta llegar a despliegues sin corte de servicio en Magento 2, Drupal y proyectos internos.</li>
+      <li>Automaticé la configuración y el aprovisionamiento de servidores con Ansible, recortando el tiempo de aprovisionamiento y manteniendo los entornos coherentes entre sí.</li>
+      <li>Instrumenté servicios y métricas clave en Datadog, lo que mejoró la estabilidad operativa y bajó el tiempo medio de resolución.</li>
+    </ul>
+    </div>
+    <div class="stint">
+    <div class="job-head">
+      <h3>Desarrollador</h3>
+      <span class="when">oct 2016 — dic 2022</span>
+    </div>
+      <p class="place">Seguí entregando código de aplicación en paralelo al trabajo de DevOps desde 2020.</p>
+    <ul>
+      <li>Construí herramientas internas de automatización de punta a punta, entre ellas una aplicación de gestión de catálogo para una cadena de joyerías suiza en PHP y Angular 2, integrando Redis, MySQL y Elasticsearch sobre una red privada y desplegada en contenedores Docker — manteniendo los datos de producto sincronizados entre los sistemas internos y los externos.</li>
+      <li>Desarrollé y mantuve proyectos de cliente sobre Magento 2 y Drupal: módulos a medida, integraciones de datos con sistemas externos y el trabajo de rendimiento que venía después en producción.</li>
+    </ul>
+    </div>
+  </article>
+  <article class="job">
+    <div class="job-head">
+      <h3>Desarrollador <span class="at">· Autocasión (Grupo Vocento)</span></h3>
+      <span class="when">sep 2015 — oct 2016</span>
+    </div>
+    <ul>
+      <li>Migré la plataforma a Symfony 2 con MySQL y Redis, mejorando el rendimiento y la gestión de contenidos de uno de los mayores portales de coches de segunda mano de España.</li>
+    </ul>
+  </article>
+  <article class="job">
+    <div class="job-head">
+      <h3>Desarrollador independiente <span class="at">· zbc.space</span></h3>
+      <span class="when">nov 2014 — actualidad</span>
+    </div>
+    <ul>
+      <li>Proyectos web para clientes directos: webs corporativas, ecommerce, gestores de contenido a medida y herramientas internas específicas.</li>
+    </ul>
+  </article>
+  <article class="job">
+    <div class="job-head">
+      <h3>Antes</h3>
+    </div>
+    <ul class="earlier">
+      <li><b>Zopo Mobile España</b> — responsable de software y ecommerce, feb 2014 – nov 2014. Tienda PrestaShop a medida y un módulo de seguimiento de pedidos construido sobre el servicio de la agencia de transporte.</li>
+      <li><b>desnaweb</b> — fundador, may 2012 – ago 2014. Un negocio de soporte técnico para tiendas de telefonía, funcionando sobre una SPA en AngularJS + Symfony que escribí yo, de los albaranes al seguimiento de reparaciones.</li>
+      <li><b>Flat Comunicación</b> — desarrollador web, ago 2013 – feb 2014.</li>
+    </ul>
+  </article>
+</section>
+
+<section>
+  <h2>La plataforma que mantengo fuera del trabajo</h2>
+  <div class="project">
+    <h3>Trading Behaviour Analyzer</h3>
+    <p>Un sistema personal que ingiere datos de mercado, saca a la luz patrones de trading destructivos y valida señales. Siete repositorios, unas 258.000 líneas de código y 420 ficheros de test, construido y operado por una sola persona. Es el sitio donde me toca ser dueño de todas las capas a la vez: la ingesta, la API, el panel, el clúster donde corren y el aviso al móvil cuando algo se rompe.</p>
+    <table>
+      <thead><tr><th>Capa</th><th>Qué es</th></tr></thead>
+      <tbody>
+        <tr><td>Backend</td><td>FastAPI + PostgreSQL, flujo de órdenes de Interactive Brokers con <code>ib_insync</code>, velas, libro de órdenes y feed por websocket</td></tr>
+        <tr><td>Frontend</td><td>React 19, Vite, Tailwind 4, TanStack Query, Recharts y un visor en three.js — seis escáneres, navegación con teclado y la versión móvil depurada en un teléfono real por USB</td></tr>
+        <tr><td>Ingesta</td><td>Proceso con APScheduler: screener → señal técnica o de LLM → Postgres; velas de Alpaca; enriquecimiento con ratings</td></tr>
+        <tr><td>Controles de riesgo</td><td>La disciplina la impone la API, no yo: una guarda que cierra la posición que pierde más del 3% del capital, tres operaciones perdedoras que bloquean un valor hasta el día siguiente, entradas condicionadas al cierre de una vela sobre una media móvil, y un LLM que solo puede dimensionar una posición dentro de esas reglas</td></tr>
+        <tr><td>Plataforma</td><td>k3s, Helmfile, Flux (GitOps, automatización de imágenes), sealed-secrets, Traefik, Cloudflare Tunnel + Access, Gitea autoalojado con runners de Actions, Renovate</td></tr>
+        <tr><td>Observabilidad</td><td>kube-prometheus-stack, Alertmanager, EFK con Kibana y trazas con OpenTelemetry desde Traefik, pasando por la API, hasta Jaeger</td></tr>
+        <tr><td>Agentes</td><td>Una cola de trabajo sobre los issues de Gitea con un agente por rol — planificar, implementar, revisar, proponer, vigilar — limitados por un libro de cuotas por turnos y alimentados por sondas deterministas que no gastan cuota (escaneos de Trivy, triaje de logs desde Elasticsearch, un vigía para la estrategia que deja de emitir señales), con un panel que se construye en CI y despliega Flux. El implementador corre hoy sobre un modelo Qwen local a través de Ollama, en una máquina de casa.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Análisis de incidentes</h2>
+  <p class="summary intro">Tres fallos de ese clúster, escritos como los escribiría para un equipo. Son la versión honesta: qué creí que estaba roto y qué lo estaba de verdad.</p>
+  <ul class="writeups">
+    <li>
+      <a href="../postmortems/es/k3s-eviction-loop.md"><b>422 reinicios por un solo carácter</b></a>
+      <p>Un <code>=</code> donde el kubelet quería un <code>&lt;</code> dejó k3s en bucle de reinicio durante seis horas — mientras las cargas seguían sirviendo tráfico, que es justo lo que lo hizo difícil de ver.</p>
+    </li>
+    <li>
+      <a href="../postmortems/es/api-killed-by-its-own-liveness-probe.md"><b>La API que mató su propia sonda de vida</b></a>
+      <p>Miles de líneas de «no hay conexión libre a la BD» en el log, y todas eran síntoma, no causa. El disparo fue una ráfaga del frontend contra un handler síncrono que retenía un pool de diez huecos.</p>
+    </li>
+    <li>
+      <a href="../postmortems/es/cloudflare-access-vs-oci-registry.md"><b>Una página de login SSO servida como imagen de contenedor</b></a>
+      <p>Cloudflare Access respondiendo a <code>/v2/</code> con una redirección rompió Flux y Trivy a la vez. La solución dependía de un detalle: de dónde saca el registro el realm de su autenticación.</p>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Herramientas</h2>
+  <dl class="skills">
+    <div><dt>AWS</dt><dd>EKS, IAM, S3, ECR, ALB, Secrets Manager</dd></div>
+    <div><dt>Orquestación</dt><dd>Kubernetes, Karpenter, k3s, Helm, Helmfile, Docker, Traefik, nginx ingress</dd></div>
+    <div><dt>Infraestructura como código</dt><dd>Terraform (módulos reutilizables, validación en CI), Ansible, Kustomize</dd></div>
+    <div><dt>GitOps y CI/CD</dt><dd>ArgoCD, Flux (con automatización de imágenes), GitLab CI, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions, Renovate</dd></div>
+    <div><dt>Observabilidad</dt><dd>Prometheus, Grafana, Alertmanager, Datadog, OpenTelemetry, Elasticsearch/Kibana (EFK), Jaeger</dd></div>
+    <div><dt>Seguridad</dt><dd>Trivy, Kyverno, Sealed Secrets, AWS Secrets Manager, Cloudflare Tunnel + Access</dd></div>
+    <div><dt>Lenguajes</dt><dd>Python, TypeScript/JavaScript, PHP, SQL, Bash</dd></div>
+    <div><dt>Frameworks</dt><dd>FastAPI, Symfony, React, Angular, Magento 2, Drupal</dd></div>
+    <div><dt>Almacenes de datos</dt><dd>PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch</dd></div>
+    <div><dt>IA en producción</dt><dd>Agent SDK y la API de Anthropic, orquestación de agentes con listas de modelos aprobados, libros de cuota y traza de auditoría, guardas contra comandos destructivos, modelos locales con Ollama</dd></div>
+  </dl>
+</section>
+
+<section>
+  <h2>Formación</h2>
+  <article class="job">
+    <div class="job-head">
+      <h3>Ingeniería de Telecomunicación <span class="at">· Universidad Pública de Navarra</span></h3>
+      <span class="when">2009</span>
+    </div>
+    <p class="place">Especialidad en imagen y sonido: procesado digital de la señal, sistemas de transmisión.</p>
+  </article>
+  <article class="job">
+    <div class="job-head">
+      <h3>Imagen y Sonido <span class="at">· Escuela CTL, Pamplona</span></h3>
+      <span class="when">2007</span>
+    </div>
+    <p class="place">Ciclo formativo de grado superior, 2.000 horas.</p>
+  </article>
+</section>
+
+<section>
+  <h2>Idiomas</h2>
+  <dl class="skills">
+    <div><dt>Español</dt><dd>Nativo</dd></div>
+    <div><dt>Inglés</dt><dd>C1 — Cambridge C1 Advanced (CAE)</dd></div>
+    <div><dt>Francés</dt><dd>B1 — intermedio</dd></div>
+  </dl>
+</section>
+
+<footer>
+  <span>Código de esta página: <a href="https://github.com/cesarZubillaga/cv">github.com/cesarZubillaga/cv</a></span>
+  <span class="no-print">Versión maquetada: imprime desde el navegador. Texto plano para ATS: <a href="cv.pdf">cv.pdf</a>.</span>
+</footer>
+
+</main>
+</body>
+</html>

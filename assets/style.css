@@ -1,4 +1,4 @@
-/* César Zubillaga — CV. No dependencies, prints to a clean 2-page PDF. */
+/* César Zubillaga — CV. Sin dependencias; la impresión del navegador es el PDF para ATS. */
 
 :root {
   --ink:        #15181d;
@@ -46,6 +46,32 @@ body {
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
 a:hover { text-decoration-style: dotted; }
 
+/* ---------- language switcher ---------- */
+
+.langs {
+  display: flex;
+  gap: .4rem;
+  align-items: center;
+  justify-content: flex-end;
+  font-size: .82rem;
+  letter-spacing: .06em;
+  margin-bottom: 1.5rem;
+}
+.langs a, .langs span {
+  padding: .22rem .55rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--ink-faint);
+  font-weight: 600;
+}
+.langs a:hover { border-color: var(--accent); color: var(--accent); }
+.langs [aria-current="page"] {
+  background: var(--accent-bg);
+  border-color: var(--accent-bg);
+  color: var(--accent);
+}
+
 /* ---------- header ---------- */
 
 header { margin-bottom: 3rem; }
@@ -68,6 +94,7 @@ h1 {
 
 .contact { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; font-size: .95rem; margin: 0; padding: 0; list-style: none; }
 
+.summary.intro { margin-top: -.5rem; }
 .summary { font-size: 1.05rem; color: var(--ink-soft); max-width: 46rem; margin: 1.75rem 0 0; }
 .summary strong { color: var(--ink); font-weight: 600; }
 

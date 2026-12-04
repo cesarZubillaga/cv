@@ -1,5 +1,7 @@
 # 422 restarts from a single character
 
+*[Español](es/k3s-eviction-loop.md)*
+
 **Date:** 13 October 2026 · **Duration:** ~6 hours · **Impact:** control plane down, workloads unaffected
 
 ## Summary
