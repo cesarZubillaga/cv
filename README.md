@@ -4,12 +4,19 @@ Pamplona / Iruña, Spain · working fully remote · willing to travel · open to
 [LinkedIn](https://www.linkedin.com/in/cesar-zubillaga-beraza) ·
 [zubillagaberazacesar.com](https://zubillagaberazacesar.com)
 
-**Six years as a software developer**, then seven keeping software running. I shipped
-production application code — PHP and Symfony backends, Angular and React frontends,
-ecommerce and bespoke internal tooling — before I moved into platform engineering, and I
-never put the code down, so I debug the service and the cluster underneath it with the
-same hands: Python, TypeScript and PHP on one side; Kubernetes on EKS, GitOps, Terraform
-and observability on the other.
+**Platform and DevOps engineer.** Seven years on the side that keeps software running:
+Kubernetes on EKS, GitOps, Terraform and observability, with the pipeline as the control
+rather than the convention. The most recent year of that has gone into putting LLM agents
+to work under real guard rails — agents that draft and review infrastructure changes, a
+router that only delegates to approved models, a guard that stops a destructive command
+before it runs, and an audit trail of all of it. I came out of six years writing production
+code and never put it down, which is why I can read the service and the cluster underneath
+it with the same hands.
+
+**What I am looking for:** a platform, DevOps, SRE or platform-tooling role — fully remote,
+EU or US — where the cluster, the delivery pipeline and the tooling around them are the
+job. I still write code every day, and that is what makes me useful on this side of the
+line; an application-development position is not what I am after.
 
 **The CV is at [zubillagaberazacesar.com](https://zubillagaberazacesar.com)** in English,
 and at [/es/](https://zubillagaberazacesar.com/es/) in Spanish. Print either page for the

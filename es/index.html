@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>César Zubillaga — Ingeniero de plataforma y DevOps</title>
-<meta name="description" content="Ingeniero de plataforma y DevOps en Pamplona. Seis años como desarrollador de software y siete manteniendo en pie lo que otros despliegan: Python, TypeScript y PHP por un lado; Kubernetes, GitOps, Terraform y observabilidad por el otro.">
+<meta name="description" content="Ingeniero de plataforma y DevOps en Pamplona. Siete años de Kubernetes, GitOps, Terraform y observabilidad —EKS en el trabajo, un clúster k3s propio en producción— y los controles que permiten a un equipo desplegar cambios escritos por agentes sin bajar el listón. Busco un puesto de plataforma, DevOps o SRE, en remoto.">
 <link rel="alternate" hreflang="en" href="https://zubillagaberazacesar.com/">
 <link rel="alternate" hreflang="x-default" href="https://zubillagaberazacesar.com/">
 <link rel="alternate" hreflang="es" href="https://zubillagaberazacesar.com/es/">
@@ -31,18 +31,31 @@
   </ul>
 
   <p class="summary">
-    <strong>Seis años como desarrollador de software</strong> y siete manteniendo software en producción. Escribí código de aplicación que fue a producción — backends en PHP y Symfony, frontends en Angular y React, ecommerce y herramientas internas a medida — antes de pasarme a la ingeniería de plataforma, y nunca dejé el código, así que depuro el servicio y el clúster que tiene debajo con las mismas manos: <strong>Python, TypeScript y PHP</strong> por un lado; <strong>Kubernetes sobre EKS, GitOps, Terraform y observabilidad</strong> por el otro. Fuera del trabajo mantengo un clúster de Kubernetes pequeño, pero en producción, para una plataforma de trading que he construido de punta a punta — con una cola de agentes que cogen issues, abren pull requests y se revisan entre ellos; uno de ellos ya sobre un modelo que corre en mi propia casa.
+    <strong>Ingeniero de plataforma y DevOps.</strong> Siete años en el lado que mantiene el software en pie: <strong>Kubernetes sobre EKS, GitOps, Terraform y observabilidad</strong>, con el pipeline como control y no como costumbre. El último año se ha ido en <strong>poner a trabajar agentes LLM con frenos de verdad</strong>: agentes que redactan y revisan cambios de infraestructura, un enrutador que solo delega en modelos aprobados, una guarda que detiene un comando destructivo antes de ejecutarse, y la traza de auditoría de todo ello. Vengo de seis años escribiendo código de producción y nunca lo dejé, que es justo por lo que leo el servicio y el clúster que tiene debajo con las mismas manos. Fuera del trabajo mantengo un clúster de Kubernetes pequeño, pero en producción, para una plataforma de trading que he construido de punta a punta, con una cola de agentes que cogen issues, abren pull requests y se revisan entre ellos — uno de ellos sobre un modelo que corre en mi propia casa.
+  </p>
+
+  <p class="objective">
+    <strong>Lo que busco:</strong> un puesto de plataforma, DevOps, SRE o de herramientas de plataforma —en remoto, UE o EE.&nbsp;UU.— donde el trabajo sea el clúster, el pipeline de entrega y las herramientas de alrededor. Sigo escribiendo código a diario, y es precisamente lo que me hace útil en este lado; lo que no busco es un puesto de desarrollo de aplicaciones.
   </p>
 </header>
 
 <section>
   <h2>De un vistazo</h2>
   <div class="cards">
-    <div class="card"><b>6 años</b><span>como desarrollador — PHP, Symfony, Angular, React, ecommerce en producción</span></div>
-    <div class="card"><b>+ 7 años</b><span>de plataforma y DevOps encima de eso, sin dejar de escribir código a diario</span></div>
-    <div class="card"><b>De punta a punta</b><span>ingesta de datos de mercado → API → panel en React → clúster, en solitario</span></div>
-    <div class="card"><b>Agentes</b><span>una cola de agentes LLM entregando PRs revisados contra un backlog real, con cuota contada</span></div>
+    <div class="card"><b>7 años</b><span>de plataforma y DevOps — Kubernetes, Terraform, GitOps, observabilidad, y el aviso al móvil</span></div>
+    <div class="card"><b>Agentes</b><span>los controles que permiten desplegar cambios escritos por agentes: modelos aprobados, guardas, auditoría</span></div>
+    <div class="card"><b>De punta a punta</b><span>ingesta de datos de mercado → API → panel en React → clúster, en producción y en solitario</span></div>
+    <div class="card"><b>+ 6 años</b><span>antes, entregando código en producción — por eso leo el servicio igual que el clúster</span></div>
   </div>
+</section>
+
+<section>
+  <h2>Ahora mismo</h2>
+  <ul class="now">
+    <li><b>Agentes con frenos, en el trabajo (2025–2026)</b> — Agentes LLM que redactan y revisan cambios de infraestructura respetando las convenciones de los módulos existentes, un enrutador de tareas sobre el Agent SDK que solo delega en una lista de modelos aprobados, un hook que detiene un comando de shell destructivo antes de ejecutarse, y un panel con cada ejecución, cada intervención y lo que queda de plan. La salida de un agente pasa por la misma validación en CI, las mismas puertas de política y la misma revisión humana que cualquier cosa escrita a mano.</li>
+    <li><b>EKS, actualización tras actualización</b> — Plano de control, addons gestionados y node pools de Karpenter a través de versiones sucesivas de Kubernetes, la última de la 1.34 a la 1.35, con el clúster y su IAM definidos en Terraform y validados en GitLab CI en cada cambio.</li>
+    <li><b>Un clúster en producción que es mío de romper</b> — k3s con Flux, Helmfile y sealed-secrets, Traefik detrás de un Cloudflare Tunnel con Access, kube-prometheus-stack y trazas de OpenTelemetry hasta Jaeger, Renovate sobre los charts — y una cola de agentes entregando pull requests revisados contra un backlog real, limitados por un libro de cuotas, con el implementador ya sobre un modelo local.</li>
+  </ul>
 </section>
 
 <section>

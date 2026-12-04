@@ -7,23 +7,48 @@
   "identity": {
     "name": "César Zubillaga Beraza",
     "contact": [
-      { "label": "github.com/cesarZubillaga", "href": "https://github.com/cesarZubillaga" },
-      { "label": "linkedin.com/in/cesar-zubillaga-beraza", "href": "https://www.linkedin.com/in/cesar-zubillaga-beraza" },
-      { "label": "zubillagaberazacesar.com", "href": "https://zubillagaberazacesar.com" }
+      {
+        "label": "github.com/cesarZubillaga",
+        "href": "https://github.com/cesarZubillaga"
+      },
+      {
+        "label": "linkedin.com/in/cesar-zubillaga-beraza",
+        "href": "https://www.linkedin.com/in/cesar-zubillaga-beraza"
+      },
+      {
+        "label": "zubillagaberazacesar.com",
+        "href": "https://zubillagaberazacesar.com"
+      }
     ]
   },
   "languages": [
-    { "code": "en", "html_lang": "en", "out": "index.html", "url_path": "/", "pdf": "cv.pdf", "short": "EN", "name": "English" },
-    { "code": "es", "html_lang": "es", "out": "es/index.html", "url_path": "/es/", "pdf": "es/cv.pdf", "short": "ES", "name": "Español" }
+    {
+      "code": "en",
+      "html_lang": "en",
+      "out": "index.html",
+      "url_path": "/",
+      "pdf": "cv.pdf",
+      "short": "EN",
+      "name": "English"
+    },
+    {
+      "code": "es",
+      "html_lang": "es",
+      "out": "es/index.html",
+      "url_path": "/es/",
+      "pdf": "es/cv.pdf",
+      "short": "ES",
+      "name": "Español"
+    }
   ],
   "pages": {
     "en": {
       "title": "César Zubillaga — Platform &amp; DevOps Engineer",
-      "description": "Platform and DevOps engineer in Pamplona, Spain. Six years as a software developer, then seven running what developers ship: Python, TypeScript and PHP on one side, Kubernetes, GitOps, Terraform and observability on the other.",
+      "description": "Platform and DevOps engineer in Pamplona, Spain. Seven years on Kubernetes, GitOps, Terraform and observability — EKS at work, a production k3s cluster of my own — and the controls that let a team ship agent-written changes safely. Looking for a platform, DevOps or SRE role, fully remote.",
       "switcher_label": "Language",
       "role": "Platform &amp; DevOps Engineer",
       "where": "Pamplona&nbsp;/&nbsp;Iruña, Spain · working fully remote · willing to travel · open to EU&nbsp;/&nbsp;US",
-      "summary": "<strong>Six years as a software developer</strong>, then seven keeping software running. I shipped production application code — PHP and Symfony backends, Angular and React frontends, ecommerce and bespoke internal tooling — before I moved into platform engineering, and I never put the code down, so I debug the service and the cluster underneath it with the same hands: <strong>Python, TypeScript and PHP</strong> on one side, <strong>Kubernetes on EKS, GitOps, Terraform and observability</strong> on the other. Outside work I run a small production Kubernetes cluster for a trading platform I built end to end — including a queue of coding agents that pick up issues, open pull requests and review each other, one of them now on a model running in my own house.",
+      "summary": "<strong>Platform and DevOps engineer.</strong> Seven years on the side that keeps software running: <strong>Kubernetes on EKS, GitOps, Terraform and observability</strong>, with the pipeline as the control rather than the convention. The most recent year of that has gone into <strong>putting LLM agents to work under real guard rails</strong> — agents that draft and review infrastructure changes, a router that only delegates to approved models, a guard that stops a destructive command before it runs, and an audit trail of all of it. I came out of six years writing production code and never put it down, which is why I can read the service and the cluster underneath it with the same hands. Outside work I run a small production Kubernetes cluster for a trading platform I built end to end, with a queue of agents that pick up issues, open pull requests and review each other — one of them on a model running in my own house.",
       "footer_source": "Source for this page: ",
       "footer_print": "Formatted page: print from the browser. Plain text for ATS: ",
       "sections": [
@@ -31,10 +56,40 @@
           "type": "cards",
           "heading": "At a glance",
           "items": [
-            { "big": "6 yrs", "text": "as a developer — PHP, Symfony, Angular, React, production ecommerce" },
-            { "big": "+ 7 yrs", "text": "platform &amp; DevOps on top of it, still writing code daily" },
-            { "big": "End to end", "text": "market data ingest → API → React dashboard → cluster, built solo" },
-            { "big": "Agents", "text": "a queue of LLM agents shipping reviewed PRs against a real backlog, on a quota ledger" }
+            {
+              "big": "7 yrs",
+              "text": "platform &amp; DevOps — Kubernetes, Terraform, GitOps, observability, on call for it"
+            },
+            {
+              "big": "Agents",
+              "text": "the controls that let a team ship agent-written changes: approved models, guards, audit"
+            },
+            {
+              "big": "End to end",
+              "text": "market data ingest → API → React dashboard → cluster, run solo in production"
+            },
+            {
+              "big": "+ 6 yrs",
+              "text": "before that, shipping production code — which is why I read the service as well as the cluster"
+            }
+          ]
+        },
+        {
+          "type": "now",
+          "heading": "Right now",
+          "items": [
+            {
+              "label": "Agents under control, at work (2025–2026)",
+              "text": "LLM agents drafting and reviewing infrastructure changes against existing module conventions, a task router on the Agent SDK that delegates only to an allowlist of approved models, a hook that stops a destructive shell command before it runs, and a dashboard of every run, every intervention and the budget left. Agent output goes through the same CI validation, policy gates and human review as anything written by hand."
+            },
+            {
+              "label": "EKS, upgrade after upgrade",
+              "text": "Control plane, managed addons and Karpenter node pools across successive Kubernetes versions, most recently 1.34 → 1.35, with the cluster and its IAM defined in Terraform and validated in GitLab CI on every change."
+            },
+            {
+              "label": "A production cluster that is mine to break",
+              "text": "k3s with Flux, Helmfile and sealed-secrets, Traefik behind a Cloudflare Tunnel with Access, kube-prometheus-stack and OpenTelemetry tracing into Jaeger, Renovate on the charts — and a queue of agents shipping reviewed pull requests against a real backlog, capped by a quota ledger, with the implementer now on a local model."
+            }
           ]
         },
         {
@@ -114,15 +169,39 @@
           "name": "Trading Behaviour Analyzer",
           "lead": "A personal system that ingests market data, surfaces destructive trading patterns and validates signals. Seven repositories, roughly 258k lines of code and 420 test files, built and operated by one person. It is the place where I get to own every layer at once — the ingest, the API, the dashboard, the cluster they run on, and the pager when it breaks.",
           "table": {
-            "head": ["Layer", "What it is"],
+            "head": [
+              "Layer",
+              "What it is"
+            ],
             "rows": [
-              ["Backend", "FastAPI + PostgreSQL, Interactive Brokers order flow over <code>ib_insync</code>, candles, order book, websocket feed"],
-              ["Frontend", "React 19, Vite, Tailwind 4, TanStack Query, Recharts, a three.js viewer — six scanners, keyboard-driven navigation, and mobile debugged on a real handset over USB"],
-              ["Ingest", "APScheduler process: screener → LLM or technical signal → Postgres; Alpaca candles; rating enrichment"],
-              ["Risk controls", "Discipline enforced by the API rather than by me: a guard that closes a position losing more than 3% of capital, three losing trades locking a symbol until the next day, entries conditional on a candle closing over a moving average, and an LLM that may size a position only inside those rules"],
-              ["Platform", "k3s, Helmfile, Flux (GitOps, image automation), sealed-secrets, Traefik, Cloudflare Tunnel + Access, self-hosted Gitea with Actions runners, Renovate"],
-              ["Observability", "kube-prometheus-stack, Alertmanager, EFK with Kibana, and OpenTelemetry tracing from Traefik through the API into Jaeger"],
-              ["Agents", "A work queue on Gitea issues with one agent per role — plan, implement, review, propose, watch — capped by a turn-based quota ledger, fed by deterministic probes that spend no quota at all (Trivy scans, log triage out of Elasticsearch, a watchdog for a strategy that stops emitting signals), with a dashboard built in CI and deployed by Flux. The implementer currently runs a local Qwen model through Ollama on a machine at home."]
+              [
+                "Backend",
+                "FastAPI + PostgreSQL, Interactive Brokers order flow over <code>ib_insync</code>, candles, order book, websocket feed"
+              ],
+              [
+                "Frontend",
+                "React 19, Vite, Tailwind 4, TanStack Query, Recharts, a three.js viewer — six scanners, keyboard-driven navigation, and mobile debugged on a real handset over USB"
+              ],
+              [
+                "Ingest",
+                "APScheduler process: screener → LLM or technical signal → Postgres; Alpaca candles; rating enrichment"
+              ],
+              [
+                "Risk controls",
+                "Discipline enforced by the API rather than by me: a guard that closes a position losing more than 3% of capital, three losing trades locking a symbol until the next day, entries conditional on a candle closing over a moving average, and an LLM that may size a position only inside those rules"
+              ],
+              [
+                "Platform",
+                "k3s, Helmfile, Flux (GitOps, image automation), sealed-secrets, Traefik, Cloudflare Tunnel + Access, self-hosted Gitea with Actions runners, Renovate"
+              ],
+              [
+                "Observability",
+                "kube-prometheus-stack, Alertmanager, EFK with Kibana, and OpenTelemetry tracing from Traefik through the API into Jaeger"
+              ],
+              [
+                "Agents",
+                "A work queue on Gitea issues with one agent per role — plan, implement, review, propose, watch — capped by a turn-based quota ledger, fed by deterministic probes that spend no quota at all (Trivy scans, log triage out of Elasticsearch, a watchdog for a strategy that stops emitting signals), with a dashboard built in CI and deployed by Flux. The implementer currently runs a local Qwen model through Ollama on a machine at home."
+              ]
             ]
           }
         },
@@ -152,16 +231,46 @@
           "type": "deflist",
           "heading": "Tools",
           "items": [
-            { "dt": "AWS", "dd": "EKS, IAM, S3, ECR, ALB, Secrets Manager" },
-            { "dt": "Orchestration", "dd": "Kubernetes, Karpenter, k3s, Helm, Helmfile, Docker, Traefik, nginx ingress" },
-            { "dt": "Infrastructure as code", "dd": "Terraform (reusable modules, CI validation), Ansible, Kustomize" },
-            { "dt": "GitOps &amp; CI/CD", "dd": "ArgoCD, Flux (incl. image automation), GitLab CI, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions, Renovate" },
-            { "dt": "Observability", "dd": "Prometheus, Grafana, Alertmanager, Datadog, OpenTelemetry, Elasticsearch/Kibana (EFK), Jaeger" },
-            { "dt": "Security", "dd": "Trivy, Kyverno, Sealed Secrets, AWS Secrets Manager, Cloudflare Tunnel + Access" },
-            { "dt": "Languages", "dd": "Python, TypeScript/JavaScript, PHP, SQL, Bash" },
-            { "dt": "Frameworks", "dd": "FastAPI, Symfony, React, Angular, Magento 2, Drupal" },
-            { "dt": "Data stores", "dd": "PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch" },
-            { "dt": "AI in production", "dd": "Agent SDK and the Anthropic API, agent orchestration with approved-model allowlists, quota ledgers and audit trails, guards against destructive commands, local models through Ollama" }
+            {
+              "dt": "AWS",
+              "dd": "EKS, IAM, S3, ECR, ALB, Secrets Manager"
+            },
+            {
+              "dt": "Orchestration",
+              "dd": "Kubernetes, Karpenter, k3s, Helm, Helmfile, Docker, Traefik, nginx ingress"
+            },
+            {
+              "dt": "Infrastructure as code",
+              "dd": "Terraform (reusable modules, CI validation), Ansible, Kustomize"
+            },
+            {
+              "dt": "GitOps &amp; CI/CD",
+              "dd": "ArgoCD, Flux (incl. image automation), GitLab CI, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions, Renovate"
+            },
+            {
+              "dt": "Observability",
+              "dd": "Prometheus, Grafana, Alertmanager, Datadog, OpenTelemetry, Elasticsearch/Kibana (EFK), Jaeger"
+            },
+            {
+              "dt": "Security",
+              "dd": "Trivy, Kyverno, Sealed Secrets, AWS Secrets Manager, Cloudflare Tunnel + Access"
+            },
+            {
+              "dt": "Languages",
+              "dd": "Python, TypeScript/JavaScript, PHP, SQL, Bash"
+            },
+            {
+              "dt": "Frameworks",
+              "dd": "FastAPI, Symfony, React, Angular, Magento 2, Drupal"
+            },
+            {
+              "dt": "Data stores",
+              "dd": "PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch"
+            },
+            {
+              "dt": "AI in production",
+              "dd": "Agent SDK and the Anthropic API, agent orchestration with approved-model allowlists, quota ledgers and audit trails, guards against destructive commands, local models through Ollama"
+            }
           ]
         },
         {
@@ -186,20 +295,30 @@
           "type": "deflist",
           "heading": "Languages",
           "items": [
-            { "dt": "Spanish", "dd": "Native" },
-            { "dt": "English", "dd": "C1 — Cambridge C1 Advanced (CAE)" },
-            { "dt": "French", "dd": "B1 — intermediate" }
+            {
+              "dt": "Spanish",
+              "dd": "Native"
+            },
+            {
+              "dt": "English",
+              "dd": "C1 — Cambridge C1 Advanced (CAE)"
+            },
+            {
+              "dt": "French",
+              "dd": "B1 — intermediate"
+            }
           ]
         }
-      ]
+      ],
+      "objective": "<strong>What I am looking for:</strong> a platform, DevOps, SRE or platform-tooling role — fully remote, EU or US — where the cluster, the delivery pipeline and the tooling around them are the job. I still write code every day, and that is what makes me useful on this side of the line; an application-development position is not what I am after."
     },
     "es": {
       "title": "César Zubillaga — Ingeniero de plataforma y DevOps",
-      "description": "Ingeniero de plataforma y DevOps en Pamplona. Seis años como desarrollador de software y siete manteniendo en pie lo que otros despliegan: Python, TypeScript y PHP por un lado; Kubernetes, GitOps, Terraform y observabilidad por el otro.",
+      "description": "Ingeniero de plataforma y DevOps en Pamplona. Siete años de Kubernetes, GitOps, Terraform y observabilidad —EKS en el trabajo, un clúster k3s propio en producción— y los controles que permiten a un equipo desplegar cambios escritos por agentes sin bajar el listón. Busco un puesto de plataforma, DevOps o SRE, en remoto.",
       "switcher_label": "Idioma",
       "role": "Ingeniero de plataforma y DevOps",
       "where": "Pamplona&nbsp;/&nbsp;Iruña, España · trabajo en remoto · disponible para viajar · abierto a UE&nbsp;/&nbsp;EE.&nbsp;UU.",
-      "summary": "<strong>Seis años como desarrollador de software</strong> y siete manteniendo software en producción. Escribí código de aplicación que fue a producción — backends en PHP y Symfony, frontends en Angular y React, ecommerce y herramientas internas a medida — antes de pasarme a la ingeniería de plataforma, y nunca dejé el código, así que depuro el servicio y el clúster que tiene debajo con las mismas manos: <strong>Python, TypeScript y PHP</strong> por un lado; <strong>Kubernetes sobre EKS, GitOps, Terraform y observabilidad</strong> por el otro. Fuera del trabajo mantengo un clúster de Kubernetes pequeño, pero en producción, para una plataforma de trading que he construido de punta a punta — con una cola de agentes que cogen issues, abren pull requests y se revisan entre ellos; uno de ellos ya sobre un modelo que corre en mi propia casa.",
+      "summary": "<strong>Ingeniero de plataforma y DevOps.</strong> Siete años en el lado que mantiene el software en pie: <strong>Kubernetes sobre EKS, GitOps, Terraform y observabilidad</strong>, con el pipeline como control y no como costumbre. El último año se ha ido en <strong>poner a trabajar agentes LLM con frenos de verdad</strong>: agentes que redactan y revisan cambios de infraestructura, un enrutador que solo delega en modelos aprobados, una guarda que detiene un comando destructivo antes de ejecutarse, y la traza de auditoría de todo ello. Vengo de seis años escribiendo código de producción y nunca lo dejé, que es justo por lo que leo el servicio y el clúster que tiene debajo con las mismas manos. Fuera del trabajo mantengo un clúster de Kubernetes pequeño, pero en producción, para una plataforma de trading que he construido de punta a punta, con una cola de agentes que cogen issues, abren pull requests y se revisan entre ellos — uno de ellos sobre un modelo que corre en mi propia casa.",
       "footer_source": "Código de esta página: ",
       "footer_print": "Versión maquetada: imprime desde el navegador. Texto plano para ATS: ",
       "sections": [
@@ -207,10 +326,40 @@
           "type": "cards",
           "heading": "De un vistazo",
           "items": [
-            { "big": "6 años", "text": "como desarrollador — PHP, Symfony, Angular, React, ecommerce en producción" },
-            { "big": "+ 7 años", "text": "de plataforma y DevOps encima de eso, sin dejar de escribir código a diario" },
-            { "big": "De punta a punta", "text": "ingesta de datos de mercado → API → panel en React → clúster, en solitario" },
-            { "big": "Agentes", "text": "una cola de agentes LLM entregando PRs revisados contra un backlog real, con cuota contada" }
+            {
+              "big": "7 años",
+              "text": "de plataforma y DevOps — Kubernetes, Terraform, GitOps, observabilidad, y el aviso al móvil"
+            },
+            {
+              "big": "Agentes",
+              "text": "los controles que permiten desplegar cambios escritos por agentes: modelos aprobados, guardas, auditoría"
+            },
+            {
+              "big": "De punta a punta",
+              "text": "ingesta de datos de mercado → API → panel en React → clúster, en producción y en solitario"
+            },
+            {
+              "big": "+ 6 años",
+              "text": "antes, entregando código en producción — por eso leo el servicio igual que el clúster"
+            }
+          ]
+        },
+        {
+          "type": "now",
+          "heading": "Ahora mismo",
+          "items": [
+            {
+              "label": "Agentes con frenos, en el trabajo (2025–2026)",
+              "text": "Agentes LLM que redactan y revisan cambios de infraestructura respetando las convenciones de los módulos existentes, un enrutador de tareas sobre el Agent SDK que solo delega en una lista de modelos aprobados, un hook que detiene un comando de shell destructivo antes de ejecutarse, y un panel con cada ejecución, cada intervención y lo que queda de plan. La salida de un agente pasa por la misma validación en CI, las mismas puertas de política y la misma revisión humana que cualquier cosa escrita a mano."
+            },
+            {
+              "label": "EKS, actualización tras actualización",
+              "text": "Plano de control, addons gestionados y node pools de Karpenter a través de versiones sucesivas de Kubernetes, la última de la 1.34 a la 1.35, con el clúster y su IAM definidos en Terraform y validados en GitLab CI en cada cambio."
+            },
+            {
+              "label": "Un clúster en producción que es mío de romper",
+              "text": "k3s con Flux, Helmfile y sealed-secrets, Traefik detrás de un Cloudflare Tunnel con Access, kube-prometheus-stack y trazas de OpenTelemetry hasta Jaeger, Renovate sobre los charts — y una cola de agentes entregando pull requests revisados contra un backlog real, limitados por un libro de cuotas, con el implementador ya sobre un modelo local."
+            }
           ]
         },
         {
@@ -290,15 +439,39 @@
           "name": "Trading Behaviour Analyzer",
           "lead": "Un sistema personal que ingiere datos de mercado, saca a la luz patrones de trading destructivos y valida señales. Siete repositorios, unas 258.000 líneas de código y 420 ficheros de test, construido y operado por una sola persona. Es el sitio donde me toca ser dueño de todas las capas a la vez: la ingesta, la API, el panel, el clúster donde corren y el aviso al móvil cuando algo se rompe.",
           "table": {
-            "head": ["Capa", "Qué es"],
+            "head": [
+              "Capa",
+              "Qué es"
+            ],
             "rows": [
-              ["Backend", "FastAPI + PostgreSQL, flujo de órdenes de Interactive Brokers con <code>ib_insync</code>, velas, libro de órdenes y feed por websocket"],
-              ["Frontend", "React 19, Vite, Tailwind 4, TanStack Query, Recharts y un visor en three.js — seis escáneres, navegación con teclado y la versión móvil depurada en un teléfono real por USB"],
-              ["Ingesta", "Proceso con APScheduler: screener → señal técnica o de LLM → Postgres; velas de Alpaca; enriquecimiento con ratings"],
-              ["Controles de riesgo", "La disciplina la impone la API, no yo: una guarda que cierra la posición que pierde más del 3% del capital, tres operaciones perdedoras que bloquean un valor hasta el día siguiente, entradas condicionadas al cierre de una vela sobre una media móvil, y un LLM que solo puede dimensionar una posición dentro de esas reglas"],
-              ["Plataforma", "k3s, Helmfile, Flux (GitOps, automatización de imágenes), sealed-secrets, Traefik, Cloudflare Tunnel + Access, Gitea autoalojado con runners de Actions, Renovate"],
-              ["Observabilidad", "kube-prometheus-stack, Alertmanager, EFK con Kibana y trazas con OpenTelemetry desde Traefik, pasando por la API, hasta Jaeger"],
-              ["Agentes", "Una cola de trabajo sobre los issues de Gitea con un agente por rol — planificar, implementar, revisar, proponer, vigilar — limitados por un libro de cuotas por turnos y alimentados por sondas deterministas que no gastan cuota (escaneos de Trivy, triaje de logs desde Elasticsearch, un vigía para la estrategia que deja de emitir señales), con un panel que se construye en CI y despliega Flux. El implementador corre hoy sobre un modelo Qwen local a través de Ollama, en una máquina de casa."]
+              [
+                "Backend",
+                "FastAPI + PostgreSQL, flujo de órdenes de Interactive Brokers con <code>ib_insync</code>, velas, libro de órdenes y feed por websocket"
+              ],
+              [
+                "Frontend",
+                "React 19, Vite, Tailwind 4, TanStack Query, Recharts y un visor en three.js — seis escáneres, navegación con teclado y la versión móvil depurada en un teléfono real por USB"
+              ],
+              [
+                "Ingesta",
+                "Proceso con APScheduler: screener → señal técnica o de LLM → Postgres; velas de Alpaca; enriquecimiento con ratings"
+              ],
+              [
+                "Controles de riesgo",
+                "La disciplina la impone la API, no yo: una guarda que cierra la posición que pierde más del 3% del capital, tres operaciones perdedoras que bloquean un valor hasta el día siguiente, entradas condicionadas al cierre de una vela sobre una media móvil, y un LLM que solo puede dimensionar una posición dentro de esas reglas"
+              ],
+              [
+                "Plataforma",
+                "k3s, Helmfile, Flux (GitOps, automatización de imágenes), sealed-secrets, Traefik, Cloudflare Tunnel + Access, Gitea autoalojado con runners de Actions, Renovate"
+              ],
+              [
+                "Observabilidad",
+                "kube-prometheus-stack, Alertmanager, EFK con Kibana y trazas con OpenTelemetry desde Traefik, pasando por la API, hasta Jaeger"
+              ],
+              [
+                "Agentes",
+                "Una cola de trabajo sobre los issues de Gitea con un agente por rol — planificar, implementar, revisar, proponer, vigilar — limitados por un libro de cuotas por turnos y alimentados por sondas deterministas que no gastan cuota (escaneos de Trivy, triaje de logs desde Elasticsearch, un vigía para la estrategia que deja de emitir señales), con un panel que se construye en CI y despliega Flux. El implementador corre hoy sobre un modelo Qwen local a través de Ollama, en una máquina de casa."
+              ]
             ]
           }
         },
@@ -328,16 +501,46 @@
           "type": "deflist",
           "heading": "Herramientas",
           "items": [
-            { "dt": "AWS", "dd": "EKS, IAM, S3, ECR, ALB, Secrets Manager" },
-            { "dt": "Orquestación", "dd": "Kubernetes, Karpenter, k3s, Helm, Helmfile, Docker, Traefik, nginx ingress" },
-            { "dt": "Infraestructura como código", "dd": "Terraform (módulos reutilizables, validación en CI), Ansible, Kustomize" },
-            { "dt": "GitOps y CI/CD", "dd": "ArgoCD, Flux (con automatización de imágenes), GitLab CI, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions, Renovate" },
-            { "dt": "Observabilidad", "dd": "Prometheus, Grafana, Alertmanager, Datadog, OpenTelemetry, Elasticsearch/Kibana (EFK), Jaeger" },
-            { "dt": "Seguridad", "dd": "Trivy, Kyverno, Sealed Secrets, AWS Secrets Manager, Cloudflare Tunnel + Access" },
-            { "dt": "Lenguajes", "dd": "Python, TypeScript/JavaScript, PHP, SQL, Bash" },
-            { "dt": "Frameworks", "dd": "FastAPI, Symfony, React, Angular, Magento 2, Drupal" },
-            { "dt": "Almacenes de datos", "dd": "PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch" },
-            { "dt": "IA en producción", "dd": "Agent SDK y la API de Anthropic, orquestación de agentes con listas de modelos aprobados, libros de cuota y traza de auditoría, guardas contra comandos destructivos, modelos locales con Ollama" }
+            {
+              "dt": "AWS",
+              "dd": "EKS, IAM, S3, ECR, ALB, Secrets Manager"
+            },
+            {
+              "dt": "Orquestación",
+              "dd": "Kubernetes, Karpenter, k3s, Helm, Helmfile, Docker, Traefik, nginx ingress"
+            },
+            {
+              "dt": "Infraestructura como código",
+              "dd": "Terraform (módulos reutilizables, validación en CI), Ansible, Kustomize"
+            },
+            {
+              "dt": "GitOps y CI/CD",
+              "dd": "ArgoCD, Flux (con automatización de imágenes), GitLab CI, Jenkins, Bitbucket Pipelines, GitHub Actions, Gitea Actions, Renovate"
+            },
+            {
+              "dt": "Observabilidad",
+              "dd": "Prometheus, Grafana, Alertmanager, Datadog, OpenTelemetry, Elasticsearch/Kibana (EFK), Jaeger"
+            },
+            {
+              "dt": "Seguridad",
+              "dd": "Trivy, Kyverno, Sealed Secrets, AWS Secrets Manager, Cloudflare Tunnel + Access"
+            },
+            {
+              "dt": "Lenguajes",
+              "dd": "Python, TypeScript/JavaScript, PHP, SQL, Bash"
+            },
+            {
+              "dt": "Frameworks",
+              "dd": "FastAPI, Symfony, React, Angular, Magento 2, Drupal"
+            },
+            {
+              "dt": "Almacenes de datos",
+              "dd": "PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch"
+            },
+            {
+              "dt": "IA en producción",
+              "dd": "Agent SDK y la API de Anthropic, orquestación de agentes con listas de modelos aprobados, libros de cuota y traza de auditoría, guardas contra comandos destructivos, modelos locales con Ollama"
+            }
           ]
         },
         {
@@ -362,12 +565,22 @@
           "type": "deflist",
           "heading": "Idiomas",
           "items": [
-            { "dt": "Español", "dd": "Nativo" },
-            { "dt": "Inglés", "dd": "C1 — Cambridge C1 Advanced (CAE)" },
-            { "dt": "Francés", "dd": "B1 — intermedio" }
+            {
+              "dt": "Español",
+              "dd": "Nativo"
+            },
+            {
+              "dt": "Inglés",
+              "dd": "C1 — Cambridge C1 Advanced (CAE)"
+            },
+            {
+              "dt": "Francés",
+              "dd": "B1 — intermedio"
+            }
           ]
         }
-      ]
+      ],
+      "objective": "<strong>Lo que busco:</strong> un puesto de plataforma, DevOps, SRE o de herramientas de plataforma —en remoto, UE o EE.&nbsp;UU.— donde el trabajo sea el clúster, el pipeline de entrega y las herramientas de alrededor. Sigo escribiendo código a diario, y es precisamente lo que me hace útil en este lado; lo que no busco es un puesto de desarrollo de aplicaciones."
     }
   }
 }

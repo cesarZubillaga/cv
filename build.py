@@ -124,6 +124,14 @@ def render_section(section, base):
             out.append("    </li>")
         out.append("  </ul>")
 
+    elif kind == "now":
+        out.append('  <ul class="now">')
+        for item in section["items"]:
+            out.append(
+                f'    <li><b>{item["label"]}</b> — {item["text"]}</li>'
+            )
+        out.append("  </ul>")
+
     elif kind == "deflist":
         out.append('  <dl class="skills">')
         for item in section["items"]:
@@ -222,6 +230,10 @@ def render_page(data, lang):
 
   <p class="summary">
     {page['summary']}
+  </p>
+
+  <p class="objective">
+    {page['objective']}
   </p>
 </header>
 
