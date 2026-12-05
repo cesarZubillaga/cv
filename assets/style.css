@@ -146,9 +146,16 @@ h3 { font-size: 1.05rem; margin: 0; font-weight: 650; letter-spacing: -0.01em; }
 .at { color: var(--ink-soft); font-weight: 400; }
 .place { color: var(--ink-faint); font-size: .88rem; margin: .2rem 0 .75rem; }
 
-.job ul { margin: .75rem 0 0; padding-left: 1.1rem; }
-.job li { margin-bottom: .4rem; color: var(--ink-soft); }
-.job li::marker { color: var(--ink-faint); }
+.job ul { margin: .75rem 0 0; padding-left: 1.1rem; list-style: none; }
+.job li { margin-bottom: .4rem; color: var(--ink-soft); text-indent: -1.1rem; }
+
+/* El topo se dibuja con ::before y no con ::marker: Chrome imprime el marcador
+   como glifo sin texto extraíble, así que un ATS que lee el PDF ve párrafos
+   densos en lugar de una lista. El contenido generado sí sale como texto. */
+.job li::before {
+  content: "\2022\00a0";
+  color: var(--ink-faint);
+}
 
 .stint { margin-top: 1.25rem; padding-left: 1rem; border-left: 2px solid var(--rule); }
 .stint .job-head h3 { font-size: .98rem; }

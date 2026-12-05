@@ -48,7 +48,7 @@
       "switcher_label": "Language",
       "role": "Platform &amp; DevOps Engineer",
       "where": "Pamplona&nbsp;/&nbsp;Iruña, Spain · working fully remote · willing to travel · open to EU&nbsp;/&nbsp;US",
-      "summary": "<strong>Platform and DevOps engineer.</strong> Seven years on the side that keeps software running: <strong>Kubernetes on EKS, GitOps, Terraform and observability</strong>, with the pipeline as the control rather than the convention. The most recent year of that has gone into <strong>putting LLM agents to work under real guard rails</strong> — agents that draft and review infrastructure changes, a router that only delegates to approved models, a guard that stops a destructive command before it runs, and an audit trail of all of it. I came out of six years writing production code and never put it down, which is why I can read the service and the cluster underneath it with the same hands. Outside work I run a small production Kubernetes cluster for a trading platform I built end to end, with a queue of agents that pick up issues, open pull requests and review each other — one of them on a model running in my own house.",
+      "summary": "<strong>Platform and DevOps engineer.</strong> Seven years on the side that keeps software running: <strong>Kubernetes on EKS, GitOps, Terraform and observability</strong>, with the pipeline as the control rather than the convention. The last year has gone into <strong>LLM agents under real guard rails</strong> — approved models, a guard on destructive commands, an audit trail of every run. Before that, six years writing production code, and I never put it down.",
       "footer_source": "Source for this page: ",
       "footer_print": "Formatted page: print from the browser. Plain text for ATS: ",
       "sections": [
@@ -229,7 +229,7 @@
         },
         {
           "type": "deflist",
-          "heading": "Tools",
+          "heading": "Skills",
           "items": [
             {
               "dt": "AWS",
@@ -318,7 +318,7 @@
       "switcher_label": "Idioma",
       "role": "Ingeniero de plataforma y DevOps",
       "where": "Pamplona&nbsp;/&nbsp;Iruña, España · trabajo en remoto · disponible para viajar · abierto a UE&nbsp;/&nbsp;EE.&nbsp;UU.",
-      "summary": "<strong>Ingeniero de plataforma y DevOps.</strong> Siete años en el lado que mantiene el software en pie: <strong>Kubernetes sobre EKS, GitOps, Terraform y observabilidad</strong>, con el pipeline como control y no como costumbre. El último año se ha ido en <strong>poner a trabajar agentes LLM con frenos de verdad</strong>: agentes que redactan y revisan cambios de infraestructura, un enrutador que solo delega en modelos aprobados, una guarda que detiene un comando destructivo antes de ejecutarse, y la traza de auditoría de todo ello. Vengo de seis años escribiendo código de producción y nunca lo dejé, que es justo por lo que leo el servicio y el clúster que tiene debajo con las mismas manos. Fuera del trabajo mantengo un clúster de Kubernetes pequeño, pero en producción, para una plataforma de trading que he construido de punta a punta, con una cola de agentes que cogen issues, abren pull requests y se revisan entre ellos — uno de ellos sobre un modelo que corre en mi propia casa.",
+      "summary": "<strong>Ingeniero de plataforma y DevOps.</strong> Siete años en el lado que mantiene el software en pie: <strong>Kubernetes sobre EKS, GitOps, Terraform y observabilidad</strong>, con el pipeline como control y no como costumbre. El último año se ha ido en <strong>agentes LLM con frenos de verdad</strong>: modelos aprobados, una guarda que detiene un comando destructivo, y la traza de auditoría de cada ejecución. Antes, seis años escribiendo código de producción, y nunca lo dejé.",
       "footer_source": "Código de esta página: ",
       "footer_print": "Versión maquetada: imprime desde el navegador. Texto plano para ATS: ",
       "sections": [
@@ -499,7 +499,7 @@
         },
         {
           "type": "deflist",
-          "heading": "Herramientas",
+          "heading": "Habilidades técnicas",
           "items": [
             {
               "dt": "AWS",
