@@ -104,6 +104,8 @@
               "bullets": [
                 "On the Aon platform, upgraded Amazon EKS — control plane, managed addons and Karpenter node pools — across successive Kubernetes versions, most recently from 1.34 to 1.35, with the cluster and its IAM defined in Terraform.",
                 "Built monitoring and alerting on Prometheus, Grafana and Alertmanager, giving teams real visibility into service health and response times.",
+                "Take part in the on-call rotation: lead the response when a service breaks, then write the analysis afterwards, so a recurring failure ends in a fix rather than in a habit.",
+                "Defined SLIs and SLOs with the teams that own each service, and tuned alerting against them so the pager fires on what users actually feel.",
                 "Managed infrastructure as code in Terraform — EKS, IAM (including IRSA), S3 and load-balancer rules — with reusable, versioned modules and GitLab CI validation on every change.",
                 "Automated container image scanning and policy enforcement with Trivy and Kyverno, and integrated secret management — AWS Secrets Manager, Sealed Secrets — into Kubernetes workloads.",
                 "Defined deployment strategies (rolling, blue/green, canary) with Helmfile and ArgoCD, and set deployment standards with development teams to shorten delivery times through GitOps and documentation people actually read.",
@@ -374,6 +376,8 @@
               "bullets": [
                 "En la plataforma de Aon, actualicé Amazon EKS — plano de control, addons gestionados y los node pools de Karpenter — a través de versiones sucesivas de Kubernetes, la última de la 1.34 a la 1.35, con el clúster y su IAM definidos en Terraform.",
                 "Monté la monitorización y el alertado sobre Prometheus, Grafana y Alertmanager, de forma que los equipos ven de verdad la salud de sus servicios y sus tiempos de respuesta.",
+                "Entro en la rotación de guardia: dirijo la respuesta cuando un servicio se rompe y escribo después el análisis, para que un fallo recurrente acabe en un arreglo y no en una costumbre.",
+                "Definí SLIs y SLOs con los equipos dueños de cada servicio, y ajusté el alertado contra ellos para que la guardia suene por lo que el usuario nota de verdad.",
                 "Gestioné la infraestructura como código en Terraform — EKS, IAM (incluido IRSA), S3 y reglas de balanceador — con módulos reutilizables y versionados, y validación en GitLab CI en cada cambio.",
                 "Automaticé el escaneo de imágenes y la aplicación de políticas con Trivy y Kyverno, e integré la gestión de secretos — AWS Secrets Manager, Sealed Secrets — en las cargas de Kubernetes.",
                 "Definí estrategias de despliegue (rolling, blue/green, canary) con Helmfile y ArgoCD, y acordé estándares de despliegue con los equipos de desarrollo para acortar los tiempos de entrega mediante GitOps y documentación que la gente lee de verdad.",
